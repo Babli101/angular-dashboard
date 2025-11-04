@@ -173,4 +173,5 @@ Please generate a [Github issue](https://github.com/codedthemes/mantis-free-angu
 - [Instagram](https://www.instagram.com/codedthemes/) 📷
 - [Facebook](https://www.facebook.com/codedthemes) 🟦
 #   a n g u l a r - d a s h b o a r d  
+ #   m a n t i s  
  
